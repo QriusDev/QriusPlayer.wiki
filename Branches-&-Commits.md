@@ -1,6 +1,6 @@
 # Branches & Commits
 ## Branch specs
-* Branch names must adhere to the following format: <username>/<ticket_number>-<ticket_shorthand_or_description>
+* Branch names must adhere to the following format: `<username>/<ticket_number>-<ticket_shorthand_or_description>`
 * All pull requests must be reviewed before accepting
 
 ## Commit specs
